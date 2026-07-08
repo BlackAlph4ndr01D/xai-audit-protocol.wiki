@@ -1,8 +1,4 @@
-Welcome to the xai-audit-protocol wiki!
  
-Baik Ameena 🌿 — ini draft **Welcome Wiki** untuk repo kamu. Formatnya cocok sebagai halaman depan Wiki GitHub, jadi pembaca langsung paham arah repo XAI Audit Protocol.  
-
----
 
 # 👋 Welcome to the XAI Audit Protocol Wiki
 
