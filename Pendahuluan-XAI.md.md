@@ -1,6 +1,6 @@
  
 
-# 📖 Pendahuluan XAI  
+# 📖 Pendahuluan  
 
 **Explainable AI (XAI)** adalah pendekatan untuk membuat keputusan sistem kecerdasan buatan bisa dipahami manusia. Selama ini, banyak model AI bekerja sebagai *black box*: kita tahu hasilnya, tapi tidak tahu alasan di balik keputusan itu.  
 
@@ -28,3 +28,4 @@ Repo ini tidak hanya teknis, tapi juga punya misi:
 
 ---
  
+# [Metode Utama](https://github.com/BlackAlph4ndr01D/xai-audit-protocol/wiki/Metode-Utama.md)
