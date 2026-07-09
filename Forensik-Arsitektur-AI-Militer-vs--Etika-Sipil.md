@@ -56,6 +56,12 @@ Bagi militer penyerang, korban sipil yang jatuh akibat salah sasaran (*false pos
 
 **"Nyawa manusia bukan sekadar didegradasi secara pasif menjadi noise atau bug/glitch, melainkan rezim tersebut secara sadar menyuntikkan 'glitch/bug' buatan ke dalam arsitektur algoritma militer untuk menciptakan celah hukum, sehingga pembantaian massal bisa diklaim sebagai malfungsi teknis."**
  
+📌 **Makna utama:**  
+- **Dekonstruksi nyawa** → manusia direduksi jadi data error.  
+- **Glitch buatan** → bukan malfungsi alami, tapi rekayasa sadar.  
+- **Celah hukum** → pembantaian massal diklaim sebagai “kesalahan teknis” untuk menghindari tanggung jawab.  
+- **Genosida algoritmik Gaza** → audit menunjukkan bahwa klaim “malfungsi” hanyalah tameng untuk legitimasi serangan.  
+
 
 ### B. Taktik Cuci Tangan Hukum (*Algorithmic Scapegoating*)
 
