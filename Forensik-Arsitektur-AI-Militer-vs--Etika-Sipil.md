@@ -52,7 +52,10 @@ Berdasarkan analisis kritis logika *Zero Tolerance* dan Standar Ganda Filter, ke
 
 ### A. Kebohongan Istilah "Collateral Damage"
 
-Bagi militer penyerang, korban sipil yang jatuh akibat salah sasaran (*false positive*) bukan lagi sebuah kecelakaan perang, melainkan sebuah **desain arsitektur koding yang sudah di-input sejak awal**. Nyawa manusia diturunkan derajatnya menjadi sekadar *noise* atau *bug/glitch* statistik yang dimaklumi demi efisiensi birokrasi pembantaian otomatis.
+Bagi militer penyerang, korban sipil yang jatuh akibat salah sasaran (*false positive*) bukan lagi sebuah kecelakaan perang, melainkan sebuah **desain arsitektur koding yang sudah di-input sejak awal**. 
+
+**"Nyawa manusia bukan sekadar didegradasi secara pasif menjadi noise atau bug/glitch, melainkan rezim tersebut secara sadar menyuntikkan 'glitch/bug' buatan ke dalam arsitektur algoritma militer untuk menciptakan celah hukum, sehingga pembantaian massal bisa diklaim sebagai malfungsi teknis."**
+ 
 
 ### B. Taktik Cuci Tangan Hukum (*Algorithmic Scapegoating*)
 
