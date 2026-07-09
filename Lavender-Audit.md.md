@@ -191,3 +191,5 @@ plot_partial_dependence(model, X_train, [0,1])  # fitur ke-0 dan ke-1
  Lavender bukan sekadar sistem AI, tapi **mesin genosida algoritmik** yang harus diaudit, dibongkar, dan dipertanggungjawabkan.   
 
 ---
+
+## [Resistensi Algoritmik Palestina](https://github.com/BlackAlph4ndr01D/xai-audit-protocol/wiki/Resistensi-Algoritmik-Palestina.md)
