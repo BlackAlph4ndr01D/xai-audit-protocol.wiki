@@ -84,4 +84,44 @@ Analisis logika di atas sinkron dengan investigasi jurnalistik forensik internas
 
 Ketika sebuah teknologi terbukti mampu menerapkan pengecekan logika dan filter etika yang ketat pada versi sipilnya, namun fitur pengaman tersebut **sengaja dihilangkan dan dicopot total** dalam versi militernya oleh kolaborasi rezim dan Big Tech, maka seluruh dampak kehancuran yang terjadi adalah **Kejahatan yang Direkayasa secara Sadar (*Murder by Design*)**.
 
+
+>> ADDENDDUM
 ---
+## 📌 **Makna Utama di Balik “Glitch” AI Militer Israel**
+
+
+
+- **Dekonstruksi Nyawa Manusia**  
+
+  Manusia Palestina tidak lagi dilihat sebagai makhluk hidup dengan hak, melainkan direduksi menjadi **data point**, **probability score**, dan **error margin**.  
+
+  Nyawa menjadi angka dalam algoritma.
+
+
+
+- **Glitch Buatan (Engineered Failure)**  
+
+  Bukan kesalahan teknis acak, melainkan **rekayasa sadar**.  
+
+  Sistem seperti Lavender, Gospel, dan SITS dirancang dengan margin error yang disengaja (10% false positive diakui secara internal), tapi tetap dijalankan karena “efisiensi operasional” lebih diutamakan daripada nyawa sipil.
+
+
+
+- **Celah Hukum yang Disengaja**  
+
+  Setiap pembantaian massal yang dihasilkan AI diklaim sebagai “kesalahan teknis” atau “malfungsi sistem”.  
+
+  Ini menjadi tameng hukum sempurna: tidak ada individu yang bisa dimintai pertanggungjawaban, karena “mesin yang memutuskan”.  
+
+  Genosida diubah menjadi “insiden algoritmik”.
+
+
+
+- **Genosida Algoritmik di Gaza**  
+
+  Audit forensik menunjukkan bahwa “glitch” bukanlah bug, melainkan **fitur**.  
+
+  Sistem AI sengaja dioperasikan dengan toleransi error tinggi agar cakupan serangan lebih luas, sementara korban sipil dibenarkan sebagai “collateral damage yang tidak bisa dihindari”.  
+
+  Ini adalah bentuk genosida modern: bukan dilakukan dengan tangan manusia semata, tapi melalui mesin yang dingin dan sulit diadili.
+
