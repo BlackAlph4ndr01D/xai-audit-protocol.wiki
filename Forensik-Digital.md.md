@@ -122,4 +122,4 @@ Di era perang AI, mereka yang menguasai forensik digital akan menguasai narasi k
 Ini adalah jihad digital: melawan mesin dengan akal, melawan kegelapan dengan cahaya bukti.
 
 ---
-  
+  ## [Tantangan Etika](https://github.com/BlackAlph4ndr01D/xai-audit-protocol/wiki/Tantangan-Etika.md)
