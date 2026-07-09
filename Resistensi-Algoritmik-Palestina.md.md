@@ -87,14 +87,19 @@ Sistem pertahanan dan dokumentasi ini dikonstruksikan menggunakan *stack* teknol
 
 ## 7. Audit Dampak Kemanusiaan & Akuntabilitas Algoritma
 
-Bagian ini mendedikasikan analisis pada fenomena *Algorithmic Erasure* (penghapusan konteks kemanusiaan oleh keputusan mesin). Penggunaan AI ofensif berskala besar memperpendek rantai keputusan penyerangan, yang secara statistik meningkatkan *disparate impact* pada populasi sipil.
+- Bagian ini mendedikasikan analisis pada fenomena *Algorithmic Erasure* (penghapusan konteks kemanusiaan oleh keputusan mesin). 
+- Penggunaan AI ofensif berskala besar memperpendek rantai keputusan penyerangan, yang secara statistik meningkatkan *disparate impact* pada populasi sipil.
 
-Ketika militer menggunakan platform berbasis AI untuk mempercepat penargetan, tingkat kesalahan (*false-positive*) sering kali diabaikan demi efisiensi operasional. Melalui implementasi instrumen XAI (seperti visualisasi *attention map* untuk membongkar klasifikasi objek pada sistem Gospel, atau SHAP untuk membedah skor anomali pada sistem Lavender), forensik digital sipil dapat menghasilkan **kontra-narasi kuantitatif**. Metrik tandingan ini menyediakan bukti empiris objektif yang mampu menunjukkan apakah suatu keputusan didasarkan pada parameter militer yang valid atau didorong oleh bias algoritma sistemik yang mengarah pada pelanggaran hukum humaniter internasional.
+- Ketika militer menggunakan platform berbasis AI untuk mempercepat penargetan, tingkat kesalahan (*false-positive*) sering kali diabaikan demi efisiensi operasional. 
+- Melalui implementasi instrumen XAI (seperti visualisasi *attention map* untuk membongkar klasifikasi objek pada sistem Gospel, atau SHAP untuk membedah skor anomali pada sistem Lavender), forensik digital sipil dapat menghasilkan **kontra-narasi kuantitatif**. 
+- Metrik tandingan ini menyediakan bukti empiris objektif yang mampu menunjukkan apakah suatu keputusan didasarkan pada parameter militer yang valid atau didorong oleh bias algoritma sistemik yang mengarah pada pelanggaran hukum humaniter internasional.
 
 ---
 
 ## 8. Kesimpulan & Arah Pengembangan (Roadmap)
 
-Protokol ini membuktikan bahwa teknologi AI tingkat lanjut tidak lagi dimonopoli secara eksklusif oleh entitas dengan anggaran tak terbatas. Dengan memanfaatkan ekosistem open-source (`scikit-learn`, `YOLO`, `QGIS`) serta kerangka kerja akuntabilitas algoritma (XAI), komunitas peneliti independen dan sipil dapat membangun sistem pertahanan berlapis.
+- Protokol ini membuktikan bahwa teknologi AI tingkat lanjut tidak lagi dimonopoli secara eksklusif oleh entitas dengan anggaran tak terbatas. 
+- Dengan memanfaatkan ekosistem open-source (`scikit-learn`, `YOLO`, `QGIS`) serta kerangka kerja akuntabilitas algoritma (XAI), komunitas peneliti independen dan sipil dapat membangun sistem pertahanan berlapis.
 
-Bukan untuk tujuan ofensif, melainkan berfokus penuh pada **transparansi data, validasi forensik objektif, dan pelindungan hak-hak dasar manusia**. Ini adalah langkah teknis operasional dalam membongkar "kotak hitam" yang mendikte penargetan berbasis data, menggantikannya dengan transparansi, akuntabilitas, dan validitas data yang dapat dipertanggungjawabkan di hadapan hukum global.
+- Bertujuan untuk fokus penuh pada **transparansi data, validasi forensik objektif, dan pelindungan hak-hak dasar manusia**. 
+- Ini adalah langkah teknis operasional dalam membongkar "kotak hitam" yang mendikte penargetan berbasis data, menggantikannya dengan transparansi, akuntabilitas, dan validitas data yang dapat dipertanggungjawabkan di hadapan hukum global.
