@@ -103,3 +103,5 @@ Sistem pertahanan dan dokumentasi ini dikonstruksikan menggunakan *stack* teknol
 
 - Bertujuan untuk fokus penuh pada **transparansi data, validasi forensik objektif, dan pelindungan hak-hak dasar manusia**. 
 - Ini adalah langkah teknis operasional dalam membongkar "kotak hitam" yang mendikte penargetan berbasis data, menggantikannya dengan transparansi, akuntabilitas, dan validitas data yang dapat dipertanggungjawabkan di hadapan hukum global.
+
+## [Forensik Digital](https://github.com/BlackAlph4ndr01D/xai-audit-protocol/wiki/Forensik-Digital.md)
