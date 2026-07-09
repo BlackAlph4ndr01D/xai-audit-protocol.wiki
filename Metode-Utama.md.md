@@ -52,4 +52,4 @@ Metode utama XAI ini saling melengkapi:
 
 Semua metode ini dipakai dalam repo untuk **audit transparansi, forensik digital, dan pembebasan Masjidil Aqsa**.  
 
-  ## [Audit Protocol Lavender](https://github.com/BlackAlph4ndr01D/xai-audit-protocol/wiki/Lavender-Audit.md)
+  ## [[Metode Tools Forensik]] >> studi kasus [Audit Protocol Lavender](https://github.com/BlackAlph4ndr01D/xai-audit-protocol/wiki/Lavender-Audit.md)
