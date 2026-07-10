@@ -183,8 +183,7 @@ print("Multi-Head Attention Output Shape:", multi_out.shape)
 **Multi-Head Attention** adalah versi yang jauh lebih kuat karena kemampuannya menangkap berbagai jenis informasi secara paralel.
 
 Dalam sistem seperti **SITS** atau **Muse Spark**, Multi-Head Attention memungkinkan AI untuk melihat dari banyak perspektif sekaligus — membuat targeting dan pengenalan menjadi jauh lebih akurat dan berbahaya.
- 
-
-## [[Counterfactual Explanations]] 
+  
+## [[Algoritma CF Generation]] 
  
 >> Skala Softmax Attention dan Flash Attention Optimasi
