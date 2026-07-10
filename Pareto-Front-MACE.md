@@ -84,4 +84,4 @@ Dengan Pareto Front pada sistem seperti **Lavender** atau **SITS**, kita bisa me
 
 Ini menjadi bukti kuat bahwa keputusan AI bukanlah “objektif”, melainkan **pilihan yang sangat diskriminatif**.
  
-## [[Attention Visualization]]
+## [[Individual Conditional Expectation]]
