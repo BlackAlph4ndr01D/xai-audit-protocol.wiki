@@ -1,6 +1,6 @@
  
 
-# 👋 Welcome to the XAI Audit Protocol Wiki
+# 👋 Welcome to the XAI Audit Protocol Wiki >> READ THIS FIRST !!! [[DISCLAIMER]]
 
 ## 📌 Tentang Wiki
 Wiki ini adalah **living library** untuk menjelaskan, mendokumentasikan, dan mengaudit sistem kecerdasan buatan berbasis *black-box*. Fokusnya pada **Explainable AI (XAI)** sebagai alat transparansi, akuntabilitas, dan forensik digital.
