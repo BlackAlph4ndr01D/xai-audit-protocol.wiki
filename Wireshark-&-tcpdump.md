@@ -37,4 +37,4 @@ Mereka membantu membuktikan bahwa surveillance dan targeting bukan terjadi secar
 
 Ini relevan karena genosida algoritmik di Palestina sangat bergantung pada aliran data real-time yang cepat dan tersembunyi.
 
-## [[Analisis Enkripsi TLS SITS]]  
+## [[Analisis Enkripsi TLS SITS]]  >> [[Teknik Domain Fronting (Cloudflare)]]
