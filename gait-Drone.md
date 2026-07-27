@@ -49,4 +49,4 @@ Bahkan jika seseorang menutup wajah atau menghindari kamera depan, cara berjalan
 
 Ini adalah salah satu alasan mengapa surveillance biometrik di Palestina semakin menyeluruh — bukan hanya wajah, tapi juga gerakan tubuh.
 
-## [[Teknis Ektrasi fitur Gait]] -- [[Algoritma Pengenalan Pola Gerakan]]
+## [[Sistem Identifikasi Biometrik pada Drone]] >> [[Teknis Ektrasi fitur Gait]] -- [[Algoritma Pengenalan Pola Gerakan]]
