@@ -48,4 +48,4 @@ Sistem identifikasi biometrik pada drone adalah kemampuan drone untuk mengenali 
 Sistem identifikasi biometrik pada drone mengubah pengawasan dari “melihat area” menjadi “mengenali individu”.  
 Di Gaza dan Tepi Barat, ini menjadi bagian penting dari mesin targeting AI Israel — memungkinkan surveillance dan serangan yang jauh lebih personal.
 
-### [[gait Drone]] atau [[face embedding di drone]]
+### [[gait Drone]] >> [[face embedding di drone]] >> [[Sistem Blue Wolf]]
