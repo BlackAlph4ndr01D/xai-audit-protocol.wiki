@@ -2,7 +2,7 @@
 
 # 🔍 Metode Utama Explainable AI (XAI)
 
-## 📌 LIME (Local Interpretable Model-agnostic Explanations)  
+## 📌 [LIME (Local Interpretable Model-agnostic Explanations)](https://github.com/BlackAlph4ndr01D/xai-audit-protocol/wiki/LIME)  
 - **Cara kerja**: membuat model sederhana di sekitar satu prediksi untuk menjelaskan keputusan lokal.  
 - **Kelebihan**: cepat, mudah dipahami, cocok untuk penjelasan individual.  
 - **Kekurangan**: hasil bisa berbeda antar run, kurang konsisten.  
@@ -10,7 +10,7 @@
 
 ---
 
-## 📌 SHAP (SHapley Additive exPlanations)  
+## 📌 [SHAP (SHapley Additive exPlanations)](https://github.com/BlackAlph4ndr01D/xai-audit-protocol/wiki/SHAP)  
 - **Cara kerja**: menghitung kontribusi tiap fitur berdasarkan teori permainan Shapley values.  
 - **Kelebihan**: hasil konsisten, bisa menjelaskan global maupun lokal.  
 - **Kekurangan**: komputasi lebih berat.  
@@ -18,7 +18,7 @@
 
 ---
 
-## 📌 Counterfactual Explanations  
+## 📌 [[Counterfactual Explanations]]  
 - **Cara kerja**: menjawab pertanyaan “apa yang harus berubah agar keputusan berbeda?”.  
 - **Kelebihan**: intuitif, mudah dipahami non-teknis.  
 - **Kekurangan**: kadang tidak realistis (misalnya perubahan ekstrem).  
@@ -26,7 +26,7 @@
 
 ---
 
-## 📌 Attention Visualization  
+## 📌 [[Attention Visualization]]  
 - **Cara kerja**: menunjukkan bagian input (teks/gambar) yang paling diperhatikan model.  
 - **Kelebihan**: visual kuat, cocok untuk citra atau teks.  
 - **Kekurangan**: sulit untuk model kompleks, interpretasi bisa ambigu.  
@@ -34,7 +34,7 @@
 
 ---
 
-## 📌 Partial Dependence Plot (PDP)  
+## 📌 [Partial Dependence Plot (PDP)](https://github.com/BlackAlph4ndr01D/xai-audit-protocol/wiki/Partial-Dependence-Plot)  
 - **Cara kerja**: menampilkan hubungan antara satu fitur dengan output model.  
 - **Kelebihan**: mudah divisualisasikan, cocok untuk analisis sederhana.  
 - **Kekurangan**: terbatas pada satu-dua variabel, tidak menangkap interaksi kompleks.  
