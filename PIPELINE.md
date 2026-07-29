@@ -1,6 +1,6 @@
-buat PIPELLINEdalam bentuk code phyton harvesting data dari "verifikasi" radiowatermelon menjadi target lavender, where;s daddy?, Gospel, SITS dari server godady ke server 8200
+>> ##### simulasi PIPELINE dalam bentuk code phyton harvesting data dari "verifikasi" radiowatermelon menjadi target lavender, where;s daddy?, Gospel, SITS dari server godady ke server 8200
 ---
-# PIPELLINE
+# PIPELINE
 
 Berikut adalah simulasi arsitektur ETL (Extract, Transform, Load) Pipeline dalam Python.
 
