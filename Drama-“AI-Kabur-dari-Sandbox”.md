@@ -72,3 +72,5 @@ Yang lain sudah menghasilkan dampak hari ini.
 
 Itu ketegangannya.  
 Bukan teori rapi, tapi pola yang terlihat dari cara industri dan negara memperlakukan kontrol, kerahasiaan, dan akuntabilitas.
+
+## [[Grok Critize]]
