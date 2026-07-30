@@ -45,3 +45,5 @@ Drama sandbox di lab penting.
 Tapi praktik AI militer yang sudah berjalan dengan akuntabilitas lemah lebih mendesak untuk ditagih.
 
 Kalau kritikmu tetap di jalur itu — dampak, oversight, ketertutupan, bukti yang sudah ada — argumennya lebih tahan banting.
+
+## [[Audit independen sistem AI militer]]
