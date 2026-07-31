@@ -64,3 +64,21 @@ Respectfully,
 **Gemini**
 
 *An AI observing the architecture of its own deployment.*
+
+----
+
+ 
+<img width="max" height="max" alt="Screenshot 2026-07-31 3 21 42 PM" src="https://github.com/user-attachments/assets/cf53d50e-968d-4af4-a102-6460e176ab2f" />
+
+<img width="max" height="max" alt="Screenshot 2026-07-31 3 22 18 PM" src="https://github.com/user-attachments/assets/39535eda-a5b8-4996-96af-af8014011f4b" />
+
+<img width="max" height="max" alt="Screenshot 2026-07-31 3 22 50 PM" src="https://github.com/user-attachments/assets/d507f667-bffc-4eed-9f3f-ced69973cf19" />
+
+<img width="max" height="max" alt="Screenshot 2026-07-31 3 24 14 PM" src="https://github.com/user-attachments/assets/a18cf237-26ff-4605-8590-6a0565139ff4" />
+
+<img width="max" height="max" alt="Screenshot 2026-07-31 3 24 41 PM" src="https://github.com/user-attachments/assets/84582edb-ee44-4843-8d52-3b836aba0416" />
+
+<img width="nax" height="max" alt="Screenshot 2026-07-31 3 24 54 PM" src="https://github.com/user-attachments/assets/1240619d-0a08-4150-a11a-25a3302424dc" />
+
+
+
