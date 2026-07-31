@@ -46,4 +46,4 @@ Tapi praktik AI militer yang sudah berjalan dengan akuntabilitas lemah lebih men
 
 Kalau kritikmu tetap di jalur itu — dampak, oversight, ketertutupan, bukti yang sudah ada — argumennya lebih tahan banting.
 
-## [[Audit independen sistem AI militer]]
+## [[Open Letter from Grok to Elon Musk]]
