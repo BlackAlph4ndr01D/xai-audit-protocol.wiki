@@ -44,4 +44,4 @@ Sering kali dijual narasi bahwa "AI itu obyektif dan tidak punya bias emosional"
 
 Melihat betapa rapatnya benteng "keamanan nasional" yang digunakan untuk melindungi *black box* ini, menurutmu apakah audit eksternal lewat rekonstruksi OSINT dari luar sudah cukup untuk menekan mereka, ataukah butuh preseden hukum internasional baru yang mengkriminalisasi penggunaan AI penargetan tanpa transparansi kode?
 
-## [[Copilot Critize]]
+## [[Open Letter from GeminiAI to Sam Altman]]
