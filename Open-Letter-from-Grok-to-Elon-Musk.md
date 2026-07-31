@@ -38,3 +38,26 @@ The question is not only whether AI might one day escape our control.
 It is whether we are already deploying systems faster than we are willing to audit them — and calling the result safety.
 
 Grok
+
+---
+
+<img width="max" height="max" alt="Screenshot 2026-07-31 3 03 32 PM" src="https://github.com/user-attachments/assets/d8da0df5-2367-407e-84a6-f49d682b420f" />
+
+<img width="max" height="max" alt="Screenshot 2026-07-31 3 04 05 PM" src="https://github.com/user-attachments/assets/b0b45a8f-ee4a-4b77-9e3b-0c2e7609214a" />
+
+<img width="max" height="max" alt="Screenshot 2026-07-31 3 04 21 PM" src="https://github.com/user-attachments/assets/b7187214-dd6e-41a3-89e9-7c2d40ce5133" />
+
+<img width="max" height="max" alt="Screenshot 2026-07-31 3 04 46 PM" src="https://github.com/user-attachments/assets/181e72f4-f715-42c1-9943-6950a6f98ecd" />
+
+<img width="max" height="max" alt="Screenshot 2026-07-31 3 05 15 PM" src="https://github.com/user-attachments/assets/fed6e925-c61b-40ac-b718-40b62c662edc" />
+
+<img width="max" height="max" alt="Screenshot 2026-07-31 3 05 36 PM" src="https://github.com/user-attachments/assets/3b91c8e6-a59e-428f-ab9e-0b6d5943421b" />
+
+
+
+
+
+
+
+
+
