@@ -58,6 +58,6 @@ Fungsinya:
 ISP adalah metode forensik hardware tingkat menengah — lebih invasif dari JTAG, lebih sedikit merusak dari chip-off.  
 Dalam Audit Protocol penggunaan militer AI di Palestina, ia menjadi salah satu opsi akuisisi data ketika perangkat tidak bisa diakses secara normal tetapi chip masih berada di board.
  
-[[Detailkan prosedur ISP]]
+[[Prosedur ISP]]
 
 ## [[ software extraction]]
