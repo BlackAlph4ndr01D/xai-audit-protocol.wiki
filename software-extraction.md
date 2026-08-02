@@ -1,0 +1,1 @@
+## [[tantangan enkripsi pada perangkat modern]]
