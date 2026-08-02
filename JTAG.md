@@ -1,6 +1,6 @@
 **JTAG dalam Kerangka Forensik Audit Protocol – Penggunaan Militer AI di Palestina**
 
-Pahami. Maksudmu adalah menempatkan **JTAG sebagai salah satu alat dalam rantai forensik** untuk mengaudit penggunaan sistem AI militer di Palestina — bukan sekadar teknik hardware biasa.
+ **JTAG sebagai salah satu alat dalam rantai forensik** untuk mengaudit penggunaan sistem AI militer di Palestina — bukan sekadar teknik hardware biasa.
 
 ### Posisi JTAG dalam Audit Protocol
 
