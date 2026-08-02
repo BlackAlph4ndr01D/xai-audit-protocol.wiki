@@ -69,6 +69,6 @@ Dalam **XAI / forensic audit protocol** terhadap penggunaan militer AI di Palest
 
 Ia membantu mendapatkan data yang kemudian dianalisis untuk mencari jejak keterhubungan dengan sistem surveillance, pengumpulan biometrik, atau rantai data yang mendukung AI targeting — bukan sebagai tools untuk mengoperasikan sistem AI itu sendiri.
 
- [[Posisi JTAG]] dalam tahapan Audit Protocol (bersama Cellebrite, chip-off, Wireshark, XAI, dll.)?
+  [Posisi JTAG](https://github.com/BlackAlph4ndr01D/xai-audit-protocol/wiki/Tahapan-Audit-Protocol---Penggunaan-Militer-AI-di-Palestina) dalam tahapan Audit Protocol (bersama Cellebrite, chip-off, Wireshark, XAI, dll.)?
 
 ## [[ISP]]
