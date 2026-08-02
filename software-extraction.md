@@ -56,7 +56,7 @@ Simulasi **prosedur operasional Software Extraction** dalam bentuk **Markdown di
 
 ---
 
-```markdown
+
 # Simulasi Prosedur Operasional Software Extraction (Audit Forensik)
 
 ## 📌 Konteks
@@ -65,7 +65,7 @@ Software Extraction dilakukan di **Tahap Akuisisi Data Lapangan** sebelum opsi J
 ---
 
 ## 📊 Flowchart
-
+``` 
                 ┌─────────────────────┐
                 │ Identifikasi Target │
                 │ (Device, OS, Chip)  │
@@ -106,7 +106,7 @@ Software Extraction dilakukan di **Tahap Akuisisi Data Lapangan** sebelum opsi J
                 │ Dokumentasi & Laporan │
                 │ (Chain of Custody)   │
                 └─────────────────────┘
-
+```
 ---
 
 ## ⚙️ Detail Langkah Praktis
