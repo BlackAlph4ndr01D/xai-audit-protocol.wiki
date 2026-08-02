@@ -69,6 +69,49 @@ Dalam **XAI / forensic audit protocol** terhadap penggunaan militer AI di Palest
 
 Ia membantu mendapatkan data yang kemudian dianalisis untuk mencari jejak keterhubungan dengan sistem surveillance, pengumpulan biometrik, atau rantai data yang mendukung AI targeting — bukan sebagai tools untuk mengoperasikan sistem AI itu sendiri.
 
+---
+# ADDENDUM
+**JTAG dan Hubungan dengan Palestina**
+
+**JTAG** (Joint Test Action Group) adalah standar industri untuk menguji dan mengakses chip secara tingkat rendah. Dalam forensik digital, JTAG dipakai sebagai salah satu metode **ekstraksi data hardware** dari perangkat yang terkunci, rusak, atau tidak bisa diakses lewat software biasa.
+
+### Cara kerja secara konseptual (tingkat tinggi)
+
+- Perangkat elektronik (ponsel, drone, modul elektronik) biasanya punya titik JTAG di papan sirkuit.
+- Lewat antarmuka itu, teknisi forensik bisa mencoba membaca memori atau melakukan akses tingkat rendah.
+- Metode ini lebih “lunak” dibanding chip-off karena tidak selalu harus melepas chip, tetapi tetap membutuhkan keahlian dan peralatan khusus.
+
+### Relevansi di konteks Palestina
+
+Hubungannya terutama pada **forensik perangkat** yang berasal dari wilayah konflik:
+
+| Perangkat | Relevansi JTAG |
+|---------|----------------|
+| **Ponsel** | Digunakan untuk mencoba mengekstrak data dari ponsel yang terkunci, rusak, atau diduga terinfeksi spyware (jika metode software gagal) |
+| **Drone / perangkat elektronik yang jatuh** | Drone atau modul yang rusak di lapangan kadang masih bisa diakses lewat JTAG untuk mengambil log, konfigurasi, atau sisa data |
+| **Perangkat surveillance / komunikasi** | Dalam investigasi, JTAG bisa menjadi salah satu jalur untuk menganalisis perangkat yang ditemukan atau disita |
+
+### Posisi JTAG dibanding metode lain
+
+- **Lebih invasif** daripada ekstraksi software biasa (UFED logis, ADB, dll.)
+- **Lebih sedikit merusak** dibanding chip-off
+- Tetap punya batasan: enkripsi modern, chip yang dikunci, atau titik JTAG yang dihilangkan pabrik bisa membuat metode ini gagal
+
+### Catatan penting
+
+- JTAG adalah teknik forensik/hardware standar di lab profesional, bukan tools khusus “untuk Palestina”.
+- Keberhasilannya sangat bergantung pada model perangkat, apakah titik JTAG masih aktif, dan apakah data terenkripsi.
+- Dalam konteks investigasi HAM atau dokumentasi, hasil forensik hardware hanya berharga jika rantai barang bukti dan analisisnya dilakukan secara hati-hati dan dapat diverifikasi.
+
+**Kesimpulan singkat:**
+
+JTAG relevan di konteks Palestina sebagai **salah satu metode forensik hardware** untuk mengambil data dari ponsel atau perangkat elektronik yang rusak/terkunci (termasuk yang berasal dari medan konflik).  
+
+
+Ia bukan sistem pengawasan, melainkan teknik akses tingkat rendah yang dipakai di laboratorium forensik ketika cara biasa sudah tidak berhasil.
+ 
+
+---
   [Posisi JTAG](https://github.com/BlackAlph4ndr01D/xai-audit-protocol/wiki/Tahapan-Audit-Protocol---Penggunaan-Militer-AI-di-Palestina) dalam tahapan Audit Protocol (bersama Cellebrite, chip-off, Wireshark, XAI, dll.)?
 
 ## [[ISP]]
