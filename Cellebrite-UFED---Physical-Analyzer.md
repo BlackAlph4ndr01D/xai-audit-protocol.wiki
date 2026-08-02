@@ -36,10 +36,11 @@ Tools forensik mobile bisa dipakai untuk mengekstrak jejak tersebut **jika** ada
 Cellebrite UFED / Physical Analyzer relevan sebagai **tools analisis perangkat** dalam investigasi spyware atau jejak aplikasi surveillance di ponsel.  
 Ia bukan tools “ajaib” yang otomatis membuktikan segalanya, tapi bagian dari rantai forensik digital yang lebih luas.
 
-Mau lanjut ke:
+Next:
 - bagaimana jejak spyware biasanya dicari secara umum (tanpa panduan teknis),
 - perbandingan tools forensik mobile lain, atau
 - keterbatasan forensik di konteks wilayah konflik?
 
+### [[Cara Kerja Pegasus]]
  
 ## [[Chip-off Forensics]]
