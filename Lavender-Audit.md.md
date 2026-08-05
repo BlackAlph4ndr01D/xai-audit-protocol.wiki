@@ -192,4 +192,4 @@ plot_partial_dependence(model, X_train, [0,1])  # fitur ke-0 dan ke-1
 
 ---
 
-## [Resistensi Algoritmik Palestina](https://github.com/BlackAlph4ndr01D/xai-audit-protocol/wiki/Resistensi-Algoritmik-Palestina.md)
+## [Resistensi Algoritmik Palestina](https://github.com/BlackAlph4ndr01D/xai-audit-protocol/wiki/Resistensi-Algoritmik-Palestina.md) >> [[Tahapan Audit Protocol: Sistem Lavender]]
