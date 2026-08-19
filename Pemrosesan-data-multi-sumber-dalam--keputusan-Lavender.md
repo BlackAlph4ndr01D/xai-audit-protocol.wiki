@@ -54,3 +54,5 @@ Tahap pengumpulan hingga penguraian data mentah adalah titik paling rawan karena
 
 * **Proxy Discrimination (Penggunaan Variabel Perantara yang Menyesatkan):** Mengubah variabel netral menjadi penanda niat jahat. Misalnya, variabel `ganti_sim_card = 3` diinterpretasikan oleh perekayasa data sebagai "usaha menghindari pelacakan", padahal realitasnya orang tersebut mengganti kartu demi mencari paket data murah atau sinyal yang lebih kuat.
 * **Reduksionisme Biner (Kehilangan Konteks Perilaku):** Memaksa konteks sosial yang rumit menjadi angka tunggal `0` atau `1`. Variabel `anggota_grup_wa_risiko = 1` tidak bisa menjelaskan apakah orang tersebut adalah anggota aktif yang menyebarkan konten, pembaca pasif, atau bahkan seseorang yang dimasukkan tanpa izin dan belum sempat keluar (*leave group*).
+
+## [[Militer AI tidak punya kesadaran]]
