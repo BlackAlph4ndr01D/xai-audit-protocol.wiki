@@ -46,3 +46,5 @@ Sistem secara konstan memperbarui struktur graf agar profil tetap akurat:
 <img width="max" height="max" alt="Screenshot 2026-08-19 5 28 00 PM" src="https://github.com/user-attachments/assets/9ab2bc01-83df-4b9c-8dce-9ac5f146d619" />
 
 * **Pemisahan Entitas (*Disambiguation*):** Jika sebuah `Entity_ID_X` mendadak memancarkan dua sinyal di lokasi yang saling berjauhan pada detik yang sama (*conflicting state*), algoritma secara otomatis memotong *edge* tersebut dan memisahkan simpul menjadi dua profil berbeda.
+
+## [[Kebutaan terhadap integritas data (data provenance)]]
