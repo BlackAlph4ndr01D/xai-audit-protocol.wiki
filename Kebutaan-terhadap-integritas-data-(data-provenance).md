@@ -56,3 +56,5 @@ Meskipun insiden keamanan di Hugging Face (seperti kebocoran *API token*, kerent
 * **Sistem Penargetan Militer:** "Pengaburan *noise*" terjadi bukan karena retas pihak luar, melainkan karena **desain logika bisnis (*business logic*) internal yang sengaja dibuat toleran terhadap *false positive*** demi mengejar kuantitas target secara instan.
 
 Isu dasarnya sama: industri AI—baik komersial open-source maupun militer—Sangat bergantung pada otomatisasi penyedotan data masif tanpa kemampuan melakukan audit kualitas data mentah (*data hygiene*) secara manual.
+
+## [[Dampak Sistemik]]
