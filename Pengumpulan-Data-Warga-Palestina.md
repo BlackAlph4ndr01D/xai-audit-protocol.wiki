@@ -69,4 +69,4 @@ Data berskala raksasa dari keempat lapisan di atas tidak bisa dibaca oleh manusi
 
 Melalui rantai pasokan data ini, tindakan paling sederhana di dunia digital—seperti mengunduh aplikasi di toko aplikasi resmi, menyalakan GPS, atau bergabung dalam grup pesan singkat—secara bertahap mengalir menjadi variabel angka yang membentuk skor keputusan pada sistem otonom.
 
-## [[Penggabungkan data jadi satu entitas tunggal]]
+## [[Penggabungan data jadi satu entitas tunggal]]
