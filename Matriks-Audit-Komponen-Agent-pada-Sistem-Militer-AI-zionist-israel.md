@@ -1,12 +1,13 @@
+ 
+### Peta jalan (*roadmap*) rekayasa AI Agent  menunjukkan bahwa setiap sistem otonom dibangun atas lapisan-lapisan yang dapat diaudit. 
 
-
-
-Peta jalan (*roadmap*) rekayasa AI Agent  menunjukkan bahwa setiap sistem otonom dibangun atas lapisan-lapisan yang dapat diaudit. Ketika arsitektur ini diterapkan pada sistem militer AI seperti **Lavender, Habsora (Gospel), dan Where's Daddy**, audit teknis dilakukan dengan membedah kegagalan di setiap lapisan komponen tersebut.
+#### Ketika arsitektur ini diterapkan pada sistem militer AI seperti **Lavender, Habsora (Gospel), dan Where's Daddy**, audit teknis dilakukan dengan membedah kegagalan di setiap lapisan komponen tersebut.
 
 ---
 
 <img width="max" height="max" alt="WhatsApp Image 2026-08-22 at 17 43 51" src="https://github.com/user-attachments/assets/dcb7d7a4-80f9-43c6-b71c-c9514b8006c2" />
-(source pic  XTwutter @e_opore )
+>> (source pic  XTwutter @e_opore )
+
 ---
 
 **1. Perception Layer vs. Data Ingestion (Krisis Provenance)**
