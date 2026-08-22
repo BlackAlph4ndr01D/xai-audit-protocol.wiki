@@ -75,8 +75,7 @@
 | Day 59  | Build a small ML prediction API | API prediksi distribusi senjata. |
 | Day 60  | Review machine learning foundations | Review ML → siap masuk ke Deep Learning untuk image/video senjata. |
 
----
-
+ 
   ---
 
 ## 📅 Timeline Day 61–90
@@ -114,8 +113,7 @@
 | Day 89  | Evaluate your deep learning model | Evaluasi model klasifikasi senjata. |
 | Day 90  | Review deep learning foundations | Review DL → siap masuk ke LLM untuk audit narasi. |
 
----
-  
+   
 ---
 
 ## 📅 Timeline Day 91–130
@@ -162,8 +160,7 @@
 | Day 128 | Optimize model selection | Pilih model terbaik untuk audit XAI. |
 | Day 129 | Benchmark model quality and cost | Benchmark kualitas audit senjata. |
 | Day 130 | Review LLM engineering fundamentals | Review LLM → siap masuk ke Prompt Engineering untuk audit transparansi. |
-
----
+ 
   ---
 
 ## 📅 Timeline Day 131–155
@@ -197,8 +194,7 @@
 | Day 155 | Build a complete prompt-driven application | Aplikasi audit senjata berbasis prompt engineering. |
 
 ---
-  
----
+   
 
 ## 📅 Timeline Day 156–195
 
@@ -246,8 +242,7 @@
 | Day 195 | Review RAG engineering | Review RAG → siap masuk ke AI Agents untuk otomatisasi audit. |
 
 ---
-  ---
-
+   
 ## 📅 Timeline Day 196–235
 
 | **Day** | **Roadmap AI Engineering** | **Relevansi ke Project Mapping Militer AI** |
@@ -294,8 +289,7 @@
 | Day 235 | Review AI agent engineering | Review agent → siap masuk ke AI Applications untuk dashboard audit. |
 
 ---
-  
----
+   
 
 ## 📅 Timeline Day 236–275
 
@@ -343,8 +337,7 @@
 | Day 275 | Review production AI engineering | Review aplikasi audit → siap masuk ke tahap evaluasi & MLOps. |
 
 ---
-  ---
-
+   
 ## 📅 Timeline Day 276–315
 
 | **Day** | **Roadmap AI Engineering** | **Relevansi ke Project Mapping Militer AI** |
@@ -391,8 +384,7 @@
 | Day 315 | Review MLOps and LLMOps | Review MLOps → siap masuk ke Advanced AI untuk multimodal audit. |
 
 ---
-  ---
-
+   
 ## 📅 Timeline Day 316–345
 
 | **Day** | **Roadmap AI Engineering** | **Relevansi ke Project Mapping Militer AI** |
@@ -429,8 +421,7 @@
 | Day 345 | Prepare the system for production | Persiapan sistem audit senjata ke produksi. |
 
 ---
-  
----
+   
 
 ## 📅 Timeline Day 346–365
 
@@ -459,4 +450,4 @@
 
 ---
 
- 
+ ## [[Roadmap day‑by‑day Project Mapping Militer AI]]
