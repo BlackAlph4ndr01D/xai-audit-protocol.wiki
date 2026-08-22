@@ -6,7 +6,7 @@
 ---
 
 <img width="max" height="max" alt="WhatsApp Image 2026-08-22 at 17 43 51" src="https://github.com/user-attachments/assets/dcb7d7a4-80f9-43c6-b71c-c9514b8006c2" />
->> (source pic  XTwutter @e_opore )
+>> (source pic from X-Twitter @e_opore )
 
 ---
 
