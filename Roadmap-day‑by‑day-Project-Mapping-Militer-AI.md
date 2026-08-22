@@ -239,6 +239,8 @@
 | Day 195 | Review milestone RAG | Dokumen milestone 6. |
 
 ---
+## 📅 Roadmap Project Mapping Militer AI (Day 196–235)
+
  | **Day** | **Task Project Mapping Militer AI** | **Output/Deliverable** |
 | --- | --- | --- |
 | Day 196 | Pelajari arsitektur AI agent | Catatan arsitektur agent audit. |
@@ -282,3 +284,166 @@
 | Day 234 | Monitoring agent di produksi | Dashboard monitoring. |
 | Day 235 | Review milestone AI Agents | Dokumen milestone 7. |
 
+ ---
+
+## 📅 Roadmap Project Mapping Militer AI (Day 236–275)
+
+| **Day** | **Task Project Mapping Militer AI** | **Output/Deliverable** |
+|---------|--------------------------------------|-------------------------|
+| Day 236 | Rancang arsitektur aplikasi audit OSINT | Dokumen arsitektur aplikasi. |
+| Day 237 | Bangun backend API audit senjata | Backend API v1. |
+| Day 238 | Bangun frontend dashboard audit | Frontend dashboard v1. |
+| Day 239 | Integrasi frontend dengan backend | Dashboard terhubung API. |
+| Day 240 | Implementasi streaming hasil audit | Streaming kontrak panjang. |
+| Day 241 | Tambah autentikasi pengguna | Modul login audit. |
+| Day 242 | Tambah otorisasi akses data | Modul role‑based access. |
+| Day 243 | Tambah memory audit per pengguna | Memory audit OSINT. |
+| Day 244 | Tambah persistensi percakapan audit | Database percakapan audit. |
+| Day 245 | Tambah fitur upload dokumen kontrak | Modul upload file. |
+| Day 246 | Bangun modul pemrosesan dokumen | Modul analisis kontrak. |
+| Day 247 | Tambah background jobs audit | Worker background audit. |
+| Day 248 | Tambah queue pipeline audit | Queue sistem audit. |
+| Day 249 | Tambah caching hasil audit | Modul caching audit. |
+| Day 250 | Tambah rate limiting API | Modul rate limit. |
+| Day 251 | Implementasi kuota penggunaan audit | Modul usage quota. |
+| Day 252 | Tracking konsumsi token LLM | Dashboard token usage. |
+| Day 253 | Bangun logic billing audit | Modul billing audit. |
+| Day 254 | Tambah manajemen subscription | Modul subscription audit. |
+| Day 255 | Proteksi API keys OSINT | Modul proteksi API. |
+| Day 256 | Proteksi prompt injection audit | Modul keamanan prompt. |
+| Day 257 | Proteksi penggunaan berlebihan | Modul usage guard. |
+| Day 258 | Implementasi content filtering | Modul filtering audit. |
+| Day 259 | Tambah audit logging | Modul logging audit. |
+| Day 260 | Implementasi error handling aplikasi | Modul error handling. |
+| Day 261 | Bangun modul feedback pengguna | Modul feedback audit. |
+| Day 262 | Tambah thumbs‑up/down evaluasi | Modul evaluasi audit. |
+| Day 263 | Simpan feedback pengguna | Database feedback audit. |
+| Day 264 | Bangun dashboard analitik audit | Dashboard analitik OSINT. |
+| Day 265 | Monitoring latency model audit | Report latency audit. |
+| Day 266 | Monitoring biaya model audit | Report biaya audit. |
+| Day 267 | Monitoring kualitas audit | Report kualitas audit. |
+| Day 268 | Optimisasi arsitektur aplikasi audit | Report optimisasi arsitektur. |
+| Day 269 | Optimisasi query database senjata | Report optimisasi DB. |
+| Day 270 | Optimisasi inference audit OSINT | Report optimisasi inference. |
+| Day 271 | Optimisasi caching aplikasi audit | Report optimisasi caching. |
+| Day 272 | Lakukan security testing aplikasi | Report security testing. |
+| Day 273 | Lakukan load testing aplikasi | Report load testing. |
+| Day 274 | Deploy aplikasi audit ke produksi | Sistem audit produksi. |
+| Day 275 | Review milestone AI Applications | Dokumen milestone 8. |
+
+---
+ 
+## 📅 Roadmap Project Mapping Militer AI (Day 276–315)
+
+| **Day** | **Task Project Mapping Militer AI** | **Output/Deliverable** |
+|---------|--------------------------------------|-------------------------|
+| Day 276 | Pelajari konsep evaluasi AI | Catatan evaluasi audit OSINT. |
+| Day 277 | Bangun dataset evaluasi audit senjata | Dataset evaluasi kontrak. |
+| Day 278 | Buat evaluasi otomatis hasil audit | Script evaluasi otomatis. |
+| Day 279 | Bandingkan output model audit | Report perbandingan model. |
+| Day 280 | Ukur akurasi klasifikasi senjata | Report akurasi audit. |
+| Day 281 | Ukur relevansi jawaban audit | Report relevansi audit. |
+| Day 282 | Ukur groundedness hasil audit | Report groundedness audit. |
+| Day 283 | Evaluasi keamanan model audit | Report keamanan audit. |
+| Day 284 | Ukur latency pipeline audit | Report latency audit. |
+| Day 285 | Ukur biaya pipeline audit | Report biaya audit. |
+| Day 286 | Bangun pipeline evaluasi audit | Pipeline evaluasi v1. |
+| Day 287 | Implementasi regression testing audit | Modul regression testing. |
+| Day 288 | Buat benchmark model audit | Benchmark model OSINT. |
+| Day 289 | Versioning model audit | Model versioning v1. |
+| Day 290 | Versioning prompt audit | Prompt versioning v1. |
+| Day 291 | Versioning dataset audit | Dataset versioning v1. |
+| Day 292 | Tracking eksperimen audit | Dashboard eksperimen. |
+| Day 293 | Manajemen eksperimen audit | Modul manajemen eksperimen. |
+| Day 294 | Monitoring model audit | Dashboard monitoring model. |
+| Day 295 | Deteksi data drift senjata | Report data drift. |
+| Day 296 | Monitoring perilaku model audit | Report perilaku model. |
+| Day 297 | Bangun dashboard observability audit | Dashboard observability v2. |
+| Day 298 | Pelajari strategi deployment model | Catatan deployment audit. |
+| Day 299 | Implementasi batch inference audit | Batch inference kontrak. |
+| Day 300 | Implementasi real‑time inference audit | Real‑time inference audit. |
+| Day 301 | Optimisasi workload GPU audit | Script optimisasi GPU. |
+| Day 302 | Pelajari quantization model audit | Catatan quantization audit. |
+| Day 303 | Pelajari kompresi model audit | Catatan kompresi audit. |
+| Day 304 | Optimisasi inference audit | Report optimisasi inference. |
+| Day 305 | Pelajari model serving | Catatan model serving audit. |
+| Day 306 | Deploy API model audit | API serving audit OSINT. |
+| Day 307 | Tambah autoscaling sistem audit | Modul autoscaling audit. |
+| Day 308 | Implementasi fallback model audit | Modul fallback audit. |
+| Day 309 | Implementasi routing model audit | Modul routing audit. |
+| Day 310 | Bangun pipeline LLMOps audit | Pipeline LLMOps v1. |
+| Day 311 | Otomatisasi evaluasi audit | Script evaluasi otomatis. |
+| Day 312 | Otomatisasi deployment audit | Script deployment otomatis. |
+| Day 313 | Otomatisasi monitoring audit | Script monitoring otomatis. |
+| Day 314 | Buat checklist readiness produksi | Checklist produksi audit. |
+| Day 315 | Review milestone MLOps & LLMOps | Dokumen milestone 9. |
+
+  ---
+
+## 📅 Roadmap Project Mapping Militer AI (Day 316–345)
+
+| **Day** | **Task Project Mapping Militer AI** | **Output/Deliverable** |
+|---------|--------------------------------------|-------------------------|
+| Day 316 | Pelajari dasar fine‑tuning | Catatan fine‑tuning audit OSINT. |
+| Day 317 | Siapkan dataset fine‑tuning kontrak senjata | Dataset fine‑tuning. |
+| Day 318 | Fine‑tuning LLM kecil untuk audit kontrak | Model fine‑tuned v1. |
+| Day 319 | Evaluasi hasil fine‑tuning | Report evaluasi model. |
+| Day 320 | Bandingkan fine‑tuning vs RAG | Report perbandingan metode. |
+| Day 321 | Pelajari parameter‑efficient fine‑tuning | Catatan optimisasi fine‑tuning. |
+| Day 322 | Deploy model quantized audit | Model quantized v1. |
+| Day 323 | Jalankan model open‑source lokal | Model lokal audit OSINT. |
+| Day 324 | Bangun aplikasi LLM lokal audit | Prototype aplikasi lokal. |
+| Day 325 | Optimisasi inference lokal | Report optimisasi inference. |
+| Day 326 | Pelajari multimodal AI | Catatan multimodal audit. |
+| Day 327 | Bangun aplikasi image understanding senjata | Model deteksi senjata dari foto. |
+| Day 328 | Bangun aplikasi document vision kontrak | Model analisis dokumen kontrak. |
+| Day 329 | Bangun aplikasi voice‑enabled audit | Prototype voice audit. |
+| Day 330 | Integrasi speech recognition | Modul speech recognition audit. |
+| Day 331 | Integrasi text‑to‑speech | Modul TTS laporan audit. |
+| Day 332 | Bangun multimodal AI assistant audit | Assistant multimodal OSINT. |
+| Day 333 | Pelajari arsitektur keamanan AI | Catatan security audit. |
+| Day 334 | Threat‑model aplikasi audit | Report threat model. |
+| Day 335 | Uji proteksi prompt injection | Report proteksi prompt. |
+| Day 336 | Uji proteksi data leakage | Report proteksi data. |
+| Day 337 | Uji keamanan tool agent audit | Report keamanan tool. |
+| Day 338 | Pelajari dasar governance AI | Catatan governance audit. |
+| Day 339 | Buat kebijakan penggunaan audit OSINT | Dokumen kebijakan audit. |
+| Day 340 | Dokumentasi risiko audit senjata | Dokumen risiko audit. |
+| Day 341 | Desain arsitektur aman sistem audit | Dokumen arsitektur aman. |
+| Day 342 | Review lengkap sistem audit OSINT | Report review sistem. |
+| Day 343 | Optimisasi sistem audit untuk skala besar | Report optimisasi skala. |
+| Day 344 | Optimisasi sistem audit untuk biaya | Report optimisasi biaya. |
+| Day 345 | Persiapan sistem audit ke produksi | Checklist produksi audit. |
+
+   
+---
+
+## 📅 Roadmap Project Mapping Militer AI (Day 346–365)
+
+| **Day** | **Task Project Mapping Militer AI** | **Output/Deliverable** |
+|---------|--------------------------------------|-------------------------|
+| Day 346 | Pilih capstone project final | Scope: sistem audit OSINT senjata Zionis Israel. |
+| Day 347 | Definisikan masalah & target pengguna | Dokumen masalah + target (peneliti, NGO, aktivis). |
+| Day 348 | Desain arsitektur sistem audit | Diagram arsitektur backend + RAG + agents. |
+| Day 349 | Desain arsitektur data | Skema data senjata, vendor, kontrak, dampak sipil. |
+| Day 350 | Desain arsitektur model | Model klasifikasi senjata + analisis propaganda. |
+| Day 351 | Bangun fondasi backend | API audit OSINT v1. |
+| Day 352 | Bangun fondasi frontend | Dashboard audit v1. |
+| Day 353 | Implementasi autentikasi pengguna | Modul login audit. |
+| Day 354 | Implementasi pipeline audit | Pipeline scraping → RAG → LLM → XAI. |
+| Day 355 | Integrasi retrieval & tool use | Modul retrieval kontrak + tool audit. |
+| Day 356 | Tambah memory audit | Memory audit OSINT. |
+| Day 357 | Tambah evaluasi sistem | Report evaluasi audit. |
+| Day 358 | Tambah observability sistem | Dashboard observability audit. |
+| Day 359 | Tambah kontrol keamanan | Modul security audit. |
+| Day 360 | Tambah kontrol biaya & usage | Modul cost control audit. |
+| Day 361 | Uji sistem audit end‑to‑end | Report uji sistem lengkap. |
+| Day 362 | Deploy sistem audit ke produksi | Sistem audit produksi online. |
+| Day 363 | Monitoring performa produksi | Dashboard monitoring produksi. |
+| Day 364 | Dokumentasi arsitektur & lessons learned | Dokumen lengkap audit OSINT. |
+| Day 365 | Publikasi sistem audit + roadmap 2027 | Publikasi project + roadmap lanjutan. |
+
+---
+ 
+
+### [[AI Engineering Roadmap 365 days Integrated with Mapping Military AI]]
