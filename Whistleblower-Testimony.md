@@ -20,7 +20,6 @@ Kelemahan: tidak ada dokumen resmi yang dilampirkan publik (kebijakan tertulis, 
 
 ---
 
-## [[Batas bukti yang lemah tertutup]]
 
 ### 2. Dokumen internal yang sempat didapat media
 
@@ -80,3 +79,5 @@ Ada juga whistleblower di sisi **Big Tech** (misalnya keluhan soal penggunaan cl
 
 Kalau yang dicari “dokumen internal whistleblower” dalam arti **PDF kebijakan + spesifikasi sistem AI**: itu hampir tidak ada di publik.  
 Kalau yang dimaksud **orang dalam yang membongkar cara sistem dipakai di Gaza**: itu sudah ada, dan itu fondasi hampir semua laporan serius soal Lavender–Gospel–Where’s Daddy?.
+
+##  [Batas bukti yang lemah tertutup](https://github.com/BlackAlph4ndr01D/xai-audit-protocol/wiki/Batas-bukti-yang-lemah---tertutup)
