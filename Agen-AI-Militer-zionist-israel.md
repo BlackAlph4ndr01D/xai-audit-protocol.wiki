@@ -1,9 +1,12 @@
-**Agen AI militer Zionis Israel adalah sistem berbasis kecerdasan buatan yang dipakai oleh Israel Defense Forces (IDF) untuk mengotomatisasi pengumpulan data, analisis target, dan eksekusi serangan. Sistem ini mengintegrasikan sensor, big data, dan algoritma prediktif sehingga bisa menghasilkan daftar target dalam jumlah besar dengan cepat, namun sering menimbulkan risiko bias dan salah sasaran.**  
+**Agen AI militer Zionis Israel adalah sistem berbasis kecerdasan buatan yang dipakai oleh tentara kependudukan israel (IOF) untuk mengotomatisasi pengumpulan data, analisis target, dan eksekusi serangan.** 
+
+- Sistem ini mengintegrasikan sensor, big data, dan algoritma prediktif sehingga bisa menghasilkan daftar target dalam jumlah besar dengan cepat, namun sering menimbulkan risiko bias dan salah sasaran.  
 
 ---
 
 ## 🔎 Definisi Agen AI Militer Israel
-- **AI Division IDF**: Unit baru dalam Direktorat C4I & Cyber Defense yang menggabungkan proyek AI militer ke dalam satu struktur operasional. Fokusnya pada big data, cloud, dan software untuk mendukung keputusan tempur.  [autonomyglobal.co](https://www.autonomyglobal.co/new-ai-division-in-idf-fuses-big-data-c4i-and-autonomous-combat-systems/)  
+- **AI Division IDF**: Unit baru dalam Direktorat C4I & Cyber Defense yang menggabungkan proyek AI militer ke dalam satu struktur operasional. 
+- Fokusnya pada big data, cloud, dan software untuk mendukung keputusan tempur.  [autonomyglobal.co](https://www.autonomyglobal.co/new-ai-division-in-idf-fuses-big-data-c4i-and-autonomous-combat-systems/)  
 - **AI Agents**: Sistem otomatis yang mendeteksi peluncur misil, menghasilkan intelijen udara real‑time, dan mempercepat koordinasi serangan. Digunakan dalam operasi di Gaza, Iran, dan Lebanon.  [Asharq Al-Awsat](https://english.aawsat.com/world/5257513-israel-deploys-ai-agents-across-multiple-fronts)  
 - **AI DSS (Decision Support Systems)**: Contoh sistem seperti *Lavender* (menghasilkan daftar target individu), *The Gospel/Habsora* (mesin intelijen dan rekomendasi serangan), dan *Where’s Daddy?* (melacak lokasi target).  [The International Institute for Strategic Studies](https://www.iiss.org/online-analysis/charting-middle-east/2026/04/the-proliferation-of-ai-enabled-military-technology-in-the-middle-east/)  
 
