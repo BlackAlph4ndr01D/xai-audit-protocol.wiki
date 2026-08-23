@@ -80,4 +80,4 @@ Tapi salah satu bukti dokumenter paling konkret soal **otomatisasi di lapisan dr
 
 Sumber: laporan Haaretz Juni 2026 (dokumen internal yang diperoleh redaksi); ringkasan sekunder di Wikipedia AI-assisted targeting & media yang mengutip Haaretz.
 
-## [Batas Bukti Lemah](https://github.com/BlackAlph4ndr01D/xai-audit-protocol/wiki/Batas-bukti-yang-lemah---tertutup)
+##  [[Forensik Jaringan Komunikasi drone]]
