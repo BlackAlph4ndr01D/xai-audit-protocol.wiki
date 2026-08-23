@@ -51,4 +51,4 @@
 <img width="max" height="nax" alt="Copilot_20260822_195202" src="https://github.com/user-attachments/assets/4dc2d279-466d-4dd3-973a-7c4859319ef8" />
 
 
-## [[Matriks Audit Komponen Agent pada Sistem Militer AI zionist israel]]
+## [[Agen AI Militer zionist israel]] >> [[Matriks Audit Komponen Agent pada Sistem Militer AI zionist israel]]
