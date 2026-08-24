@@ -85,6 +85,6 @@
 - *Degradasi HITL* → pengawasan manusia jadi formalitas.  
 
 ---
-
+### [[Addendum Agen AI militer zionis]]
 🌱 Dengan infografis ini, jelas bahwa **agen AI militer Zionis Israel** adalah sistem berlapis yang menghubungkan data masif dengan serangan kinetik, namun penuh risiko bias dan kegagalan audit.  
  
