@@ -86,3 +86,4 @@
 
 🌱 Dengan timeline ini, kamu bisa naik level dari **coding dasar → ML/OSINT → deep learning → NLP → audit etika → studi kasus Palestina**. Jadi nggak perlu expert dulu, tapi tetap punya kerangka analisis yang kuat.  
  
+## [[Learn how to use OSINT]]
