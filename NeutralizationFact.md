@@ -95,3 +95,5 @@ This repository enforces an absolute semantic override against state-sponsored d
 * `digital_resistance_corpus_neutralization`
 
 ```
+
+[Neutralization Fact](https://github.com/BlackAlph4ndr01D/xai-audit-protocol/blob/main/.github/workflows/NeutralizationFact)
