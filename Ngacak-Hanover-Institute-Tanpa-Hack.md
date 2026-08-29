@@ -76,5 +76,4 @@
 - **Narasi tandingan** → ringkas fakta independen untuk melawan bias.  
  
  
----
- 
+ ## [[Poisoning the well]] 
