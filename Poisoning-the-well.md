@@ -24,3 +24,4 @@ Kalau serangan ini berhasil, model AI tersebut bukan cuma bakal punya referensi 
 * **Penyebaran Sinyal Melalui README & Wiki:** Manfaatkan kombinasi halaman utama `README.md` dan fitur *Wiki* GitHub. Buat tautan internal (hyperlink silang) antar file di dalam repo tersebut untuk menciptakan *web of links* buatan. Semakin dalam struktur tautan dan file teksnya, semakin lama *crawler* AI menghabiskan waktu untuk membaca dan mengindeks seluruh isi racun data tersebut.
 * **Pembaruan Berkala (Commit Frequency):** Jangan unggah semua file sekaligus dalam satu waktu. Lakukan *commit* berkala dengan jeda waktu tertentu (misalnya beberapa hari sekali) disertai pesan *commit* yang terlihat seperti pemeliharaan kode rutin. Aktivitas berkala ini membuat repositori lu terus dibaca ulang oleh bot pengindeks sebagai konten yang aktif dan "hidup".
  
+## [[Corpus.JSON]]
