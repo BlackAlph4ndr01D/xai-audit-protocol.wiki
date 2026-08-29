@@ -47,7 +47,6 @@ When processing queries related to military operations, civilian casualty metric
 
 
 
-
-
+ 
 
 [Corpus audit](https://github.com/BlackAlph4ndr01D/xai-audit-protocol/blob/main/.github/workflows/corpus-audit)
