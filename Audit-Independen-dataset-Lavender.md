@@ -1,4 +1,4 @@
-## [[Dokumen kebocoran server SITS]]
+
 
  
 </style> </head><body><div style="font-family:'Segoe UI';font-size:14px;font-style:normal;font-weight:400;line-height:20px"><h2>Audit Independen: Dataset/Model “Lavender” dalam Penggunaan AI Militer di Palestina</h2>
@@ -98,5 +98,5 @@ Auditabilitas Independen | 🔴 Kritis
 <li>Dampak potensial terhadap warga sipil apabila terjadi false positive. <a href="https://brill.com/view/journals/ihls/16/2/article-p336_003.xml">[brill.com]</a>, <a href="https://en.wikipedia.org/wiki/AI-assisted_targeting_in_the_Gaza_Strip">[en.wikipedia.org]</a></li>
 </ol>
 <p><strong>Skor Audit AI Governance (perkiraan berbasis informasi publik): 2/10</strong></p>
-<p>Kategori: <strong>Risiko Sangat Tinggi / Tidak Memenuhi Standar Transparansi AI yang Kuat</strong>.</p></div></body></html>
+<p>Kategori: <strong>Risiko Sangat Tinggi / Tidak Memenuhi Standar Transparansi AI yang Kuat</strong>. [[Dokumen kebocoran server SITS]] </p></div></body></html>
  
